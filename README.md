@@ -134,7 +134,3 @@ terraform destroy
 ## Author
 
 **Benjamin Cooper**
-
-## License
-
-Licensed under the Apache License 2.0. See [`LICENSE.md`](LICENSE.md).
